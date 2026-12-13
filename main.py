@@ -85,3 +85,4 @@ def predict(data: PredictRequestData):
 @app.get("/health")
 def health():
     return {"status": "ok", "model_loaded": onnx_session is not None}
+    
